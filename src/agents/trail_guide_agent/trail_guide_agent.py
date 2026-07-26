@@ -21,7 +21,8 @@ project_client = AIProjectClient(
 agent = project_client.agents.create_version(
     agent_name=os.environ["AGENT_NAME"],
     definition=PromptAgentDefinition(
-        model=os.getenv("gpt-5-mini"),  # Use Global Standard model
+      #  model=os.getenv("MODEL_NAME", "gpt-5.1),  # Use Global Standard model
+        model="gpt-5-mini",
         instructions=instructions,
     ),
 )
